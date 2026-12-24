@@ -15,4 +15,12 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Vani27006/DSA/tree/master/0073-set-matrix-zeroes) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Vani27006/DSA/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Vani27006/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
