@@ -19,8 +19,21 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Vani27006/DSA/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Vani27006/DSA/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Vani27006/DSA/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Vani27006/DSA/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Vani27006/DSA/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Vani27006/DSA/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
