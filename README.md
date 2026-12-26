@@ -6,11 +6,13 @@
 | ------- |
 | [0001-two-sum](https://github.com/Vani27006/DSA/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Vani27006/DSA/tree/master/0073-set-matrix-zeroes) |
+| [3842-toggle-light-bulbs](https://github.com/Vani27006/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Vani27006/DSA/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Vani27006/DSA/tree/master/0073-set-matrix-zeroes) |
+| [3842-toggle-light-bulbs](https://github.com/Vani27006/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -36,4 +38,12 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Vani27006/DSA/tree/master/0672-bulb-switcher-ii) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Vani27006/DSA/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Vani27006/DSA/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
