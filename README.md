@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Vani27006/DSA/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Vani27006/DSA/tree/master/0073-set-matrix-zeroes) |
 | [3842-toggle-light-bulbs](https://github.com/Vani27006/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Vani27006/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -52,4 +53,8 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Vani27006/DSA/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Vani27006/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
