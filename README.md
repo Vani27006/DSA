@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Vani27006/DSA/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Vani27006/DSA/tree/master/0073-set-matrix-zeroes) |
+| [0645-set-mismatch](https://github.com/Vani27006/DSA/tree/master/0645-set-mismatch) |
 | [3842-toggle-light-bulbs](https://github.com/Vani27006/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Vani27006/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
@@ -13,6 +14,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Vani27006/DSA/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Vani27006/DSA/tree/master/0073-set-matrix-zeroes) |
+| [0645-set-mismatch](https://github.com/Vani27006/DSA/tree/master/0645-set-mismatch) |
 | [3842-toggle-light-bulbs](https://github.com/Vani27006/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
@@ -31,6 +33,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/Vani27006/DSA/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/Vani27006/DSA/tree/master/0672-bulb-switcher-ii) |
 ## Depth-First Search
 |  |
@@ -43,6 +46,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/Vani27006/DSA/tree/master/0645-set-mismatch) |
 | [3842-toggle-light-bulbs](https://github.com/Vani27006/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
