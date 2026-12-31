@@ -27,6 +27,7 @@
 | ------- |
 | [0319-bulb-switcher](https://github.com/Vani27006/DSA/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Vani27006/DSA/tree/master/0672-bulb-switcher-ii) |
+| [0728-self-dividing-numbers](https://github.com/Vani27006/DSA/tree/master/0728-self-dividing-numbers) |
 | [3894-traffic-signal-color](https://github.com/Vani27006/DSA/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
