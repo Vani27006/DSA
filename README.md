@@ -16,6 +16,7 @@
 | [0001-two-sum](https://github.com/Vani27006/DSA/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Vani27006/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0645-set-mismatch](https://github.com/Vani27006/DSA/tree/master/0645-set-mismatch) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Vani27006/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Vani27006/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Vani27006/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
@@ -59,6 +60,7 @@
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Vani27006/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Vani27006/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Vani27006/DSA/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
